@@ -15,6 +15,14 @@ URL: /v1/assembly_lines
       ...
     ]
   },
+  {
+    "id": 2,
+    "name": "LG Washing Machine",
+    "stations": [
+      { "id": 1, "name": "Case Assembly", "estimated_time": 900},
+      ...
+    ]
+  },
   ...
 ]
 ```
